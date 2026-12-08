@@ -1,0 +1,6 @@
+Set-Content -Path "mfua-cloud\.gitignore" -Value @(
+    ".env",
+    "*.local.*",
+    "logs/",
+    "screenshots/private/"
+)
