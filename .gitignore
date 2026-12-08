@@ -1,6 +1,28 @@
-Set-Content -Path "mfua-cloud\.gitignore" -Value @(
-    ".env",
-    "*.local.*",
-    "logs/",
-    "screenshots/private/"
-)
+# Local environment / secrets
+.env*
+!.env.example
+!env/.env.example
+
+# Local overrides
+*.local.*
+docker-compose.override.yml
+
+# Logs / temp / private artifacts
+logs/
+tmp/
+temp/
+.cache/
+*.log
+screenshots/private/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editors / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
