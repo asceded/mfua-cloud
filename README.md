@@ -71,6 +71,8 @@ OO_DB_PASSWORD=...
 
 RABBITMQ_USER=onlyoffice
 RABBITMQ_PASSWORD=...
+
+REDIS_PASSWORD=...
 ```
 
 Rules:
@@ -108,7 +110,7 @@ true
 5. Start Nextcloud:
 
 ```bash
-docker compose -f compose/extcloud/docker-compose.yml --env-file .env up -d
+docker compose -f compose/nextcloud/docker-compose.yml --env-file .env up -d
 ```
 
 Open:
